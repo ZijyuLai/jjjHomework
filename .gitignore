@@ -1,0 +1,6 @@
+build/
+*.txt
+!sample_config.txt
+!CMakeLists.txt
+.DS_Store
+fusion_log.txt

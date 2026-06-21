@@ -1,0 +1,3 @@
+# 车路协同感知模拟系统 传感器配置
+VehicleCamera,S001,FrontCam,0,0,50,0,90
+RoadCamera,R001,CrossCam,60,30,35,R1,2
