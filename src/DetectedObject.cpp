@@ -3,6 +3,7 @@
 #include <sstream>
 #include <algorithm>
 #include <cmath>
+#include <vector>
 
 std::string objectTypeToString(ObjectType type) {
     switch (type) {
