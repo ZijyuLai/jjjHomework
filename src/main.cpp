@@ -13,6 +13,9 @@
 #include <functional>
 #include <iomanip>
 #include <iostream>
+#ifdef _WIN32
+#include <windows.h>
+#endif
 #include <limits>
 #include <memory>
 #include <sstream>
@@ -227,6 +230,9 @@ void printMenu() {
 }
 
 int main() {
+#ifdef _WIN32
+    SetConsoleOutputCP(65001);  // 设置控制台输出为 UTF-8
+#endif
     std::vector<std::unique_ptr<Sensor>> sensors;
     FusionCenter fusion;
     FusionLogger logger("fusion_log.txt");
